@@ -13,7 +13,8 @@ CÓMO ABRIR
 
 PERSONALIZACIÓN
 - Los colores principales están al comienzo de styles.css, en :root:
-  --ink: #080808;
+  --ink: #424047;
+  --ink-soft: #504d55;
   --ivory: #f8f0db;
   --pink: #ff92a7;
 - Los textos de la carta son una propuesta visual inicial. Reemplázalos por los productos y descripciones reales de Oro Sushi.

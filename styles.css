@@ -1,6 +1,6 @@
 :root {
-  --ink: #080808;
-  --ink-soft: #151313;
+  --ink: #424047;
+  --ink-soft: #504d55;
   --ivory: #f8f0db;
   --ivory-muted: #e8dfc9;
   --pink: #ff92a7;
@@ -145,7 +145,7 @@ h1, h2, h3, p { margin-top: 0; }
   .mobile-nav summary { list-style: none; cursor: pointer; width: 42px; height: 42px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
   .mobile-nav summary::-webkit-details-marker { display: none; }
   .mobile-nav summary span { width: 21px; height: 1px; background: var(--ivory); display: block; }
-  .mobile-nav nav { position: absolute; right: 0; top: 52px; width: 205px; background: #171514; border: 1px solid rgba(248,240,219,.17); padding: 12px 18px; display: flex; flex-direction: column; box-shadow: 0 15px 30px rgba(0,0,0,.3); }
+  .mobile-nav nav { position: absolute; right: 0; top: 52px; width: 205px; background: var(--ink-soft); border: 1px solid rgba(248,240,219,.17); padding: 12px 18px; display: flex; flex-direction: column; box-shadow: 0 15px 30px rgba(0,0,0,.3); }
   .mobile-nav nav a { padding: 13px 0; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--ivory); border-bottom: 1px solid rgba(248,240,219,.1); }
   .mobile-nav nav a:last-child { border: 0; }
   .hero { display: flex; flex-direction: column; padding-top: 48px; padding-bottom: 70px; gap: 46px; }
