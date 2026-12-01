@@ -361,7 +361,7 @@ a {
 
 .hero-photo-stage img {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: center;
   transition: transform 0.6s ease;
@@ -762,7 +762,7 @@ a {
 
 .promo-photo img {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   transition: transform 0.55s ease;
 }
@@ -869,7 +869,7 @@ a {
 
 .promo-panoramic-photo img {
   width: 100%;
-  aspect-ratio: 16 / 7;
+  aspect-ratio: 16 / 11;
   object-fit: cover;
   transition: transform 0.55s ease;
 }
@@ -911,7 +911,7 @@ a {
 
 .promo-strip-photo img {
   width: 100%;
-  aspect-ratio: 16 / 6;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   transition: transform 0.55s ease;
 }
@@ -1042,7 +1042,7 @@ a {
 
 .trad-banner img {
   width: 100%;
-  aspect-ratio: 16 / 7;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
@@ -1165,7 +1165,7 @@ a {
 
 .feature-photo-bleed img {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 8.5;
   object-fit: cover;
   transition: transform 0.6s ease;
 }
@@ -1574,7 +1574,7 @@ a {
   }
 
   .promo-panoramic-photo img {
-    aspect-ratio: 16 / 7;
+    aspect-ratio: 4 / 3;
   }
 
   /* Botón único "Pedir aquí" recto y ancho en móvil */
