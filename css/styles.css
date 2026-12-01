@@ -869,7 +869,7 @@ a {
 
 .promo-panoramic-photo img {
   width: 100%;
-  aspect-ratio: 21 / 6;
+  aspect-ratio: 16 / 7;
   object-fit: cover;
   transition: transform 0.55s ease;
 }
