@@ -1,138 +1,1037 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#424047">
-  <meta name="description" content="Oro Sushi. Una experiencia de sushi donde cada detalle importa.">
-  <title>Oro Sushi — El arte de disfrutar</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GORO Sushi — Delivery en Temuco. Un encuentro entre lo gourmet y lo cotidiano: rolls grandes, promos, sushi burgers, hand rolls y ceviches. No es delivery, es GORO." />
+  <meta name="theme-color" content="#171719" />
+  <title>GORO Sushi | Carta Oficial • Delivery Temuco</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+  <!-- Tipografía Editorial (Cormorant Garamond) + Sans Geométrica (Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Oro Sushi, inicio">
-      <img src="assets/oro-logo.png" alt="Oro Sushi">
-    </a>
 
-    <nav class="desktop-nav" aria-label="Navegación principal">
-      <a href="#esencia">Nuestra esencia</a>
-      <a href="#carta">La carta</a>
-      <a href="#experiencia">Experiencia</a>
-    </nav>
+  <!-- =========================================================
+       HEADER SOBRIO CON LÍNEA DIVISORIA INFERIOR
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="GORO Sushi - Inicio">
+        <img src="assets/img/logo-goro.png" alt="GORO Sushi" width="124" height="58" />
+      </a>
 
-    <a class="header-cta" href="#carta">Descubrir la carta <span aria-hidden="true">↗</span></a>
-
-    <details class="mobile-nav">
-      <summary aria-label="Abrir menú de navegación"><span></span><span></span></summary>
-      <nav aria-label="Navegación móvil">
-        <a href="#esencia">Nuestra esencia</a>
-        <a href="#carta">La carta</a>
-        <a href="#experiencia">Experiencia</a>
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#carta" class="nav-link">Menú Carta</a>
+        <a href="#promos" class="nav-link">Promos</a>
+        <a href="#rolls-autor" class="nav-link">Rolls</a>
+        <a href="#burgers" class="nav-link">Burgers</a>
+        <a href="#ceviches" class="nav-link">Ceviches</a>
+        <a href="#esencia" class="nav-link">Esencia GORO</a>
       </nav>
-    </details>
+
+      <div class="header-mobile-actions">
+        <a href="#carta" class="mobile-carta-shortcut">Menú Carta</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir secciones de la carta" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section class="hero" id="inicio">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> SUSHI · DETALLE · EXPERIENCIA</p>
-        <h1>El arte de<br>disfrutar <em>cada</em><br><em>bocado.</em></h1>
-        <p class="hero-description">Una propuesta que celebra el equilibrio, la dedicación y el placer de compartir algo especial.</p>
-        <div class="hero-actions">
-          <a class="button button-pink" href="#carta">Explorar la carta <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="#esencia">Conoce Oro <span aria-hidden="true">↓</span></a>
+    <!-- =========================================================
+         HERO EDITORIAL ASIMÉTRICO (COMPOSICIÓN ABIERTA SIN CAJAS)
+         ========================================================= -->
+    <section class="hero-section" id="inicio">
+      <div class="container hero-editorial">
+        <div class="hero-copy">
+          <p class="editorial-kicker">
+            <span class="kicker-mark" aria-hidden="true"></span>
+            DELIVERY TEMUCO &middot; PREPARADO AL MOMENTO
+          </p>
+
+          <h1 class="hero-title">
+            No es delivery,<br />
+            <em>es GORO.</em>
+          </h1>
+
+          <p class="hero-subtitle">
+            Un encuentro entre <strong>lo gourmet y lo cotidiano</strong>: rolls grandes, sabor auténtico, presentación contemporánea y despacho rápido en Temuco. Explora la carta oficial y coordina tu pedido directo por WhatsApp.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#carta" class="btn btn-primary btn-lg">
+              Explorar Menú Carta
+            </a>
+            <a href="#promos" class="btn btn-outline btn-lg">
+              Ver Promos desde $15.900
+            </a>
+          </div>
         </div>
-        <div class="hero-note"><span class="note-star">✳</span><span>BUENO, CON CALMA.<br>HECHO PARA DISFRUTAR.</span></div>
+
+        <!-- Fotografía Gastronómica Integrada al Lienzo Oscuro -->
+        <div class="hero-visual">
+          <figure class="hero-photo-stage">
+            <img src="assets/img/carta/hero-signature.jpg"
+                 alt="Roll GORO Sushi con salmón fresco, salsa de maracuyá y merkén"
+                 width="840"
+                 height="313"
+                 fetchpriority="high" />
+            <figcaption class="hero-photo-caption">
+              <span class="caption-script">Sushi que se hace notar…</span>
+              <span class="caption-meta">SALMÓN FRESCO &middot; MARACUYÁ &middot; MERKÉN</span>
+            </figcaption>
+          </figure>
+
+          <!-- Índice Rápido Editorial con Líneas Divisoras -->
+          <div class="hero-index" aria-label="Accesos directos a la carta">
+            <a href="#promos" class="hero-index-row">
+              <span class="index-num">01</span>
+              <span class="index-name">Promos &amp; Tablas (30 a 60 pzs)</span>
+              <span class="index-price">Desde $15.900</span>
+            </a>
+            <a href="#rolls-autor" class="hero-index-row">
+              <span class="index-num">02</span>
+              <span class="index-name">Rolls de Autor &amp; Tradicionales</span>
+              <span class="index-price">39 variedades</span>
+            </a>
+            <a href="#burgers" class="hero-index-row">
+              <span class="index-num">03</span>
+              <span class="index-name">Sushi Burgers, Hand Rolls &amp; Ceviches</span>
+              <span class="index-price">1x y Promo 2x</span>
+            </a>
+          </div>
+        </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="hero-photo photo-main" role="img" aria-label="Selección de sushi presentada sobre una mesa oscura"></div>
-        <div class="photo-frame"></div>
-        <div class="hero-stamp"><span>ORO</span><small>SUSHI<br>EXPERIENCE</small></div>
-        <p class="vertical-caption">UNA EXPERIENCIA EN CADA DETALLE</p>
-        <div class="photo-caption"><span>01 / 03</span><span>EL PLACER DE LO BIEN HECHO</span></div>
+      <!-- Franja Horizontal de Atributos con Divisores Verticales -->
+      <div class="attributes-strip">
+        <div class="container attributes-grid">
+          <div class="attribute-item">
+            <span class="attribute-index">I</span>
+            <div>
+              <strong class="attribute-title">Rolls de autor</strong>
+              <span class="attribute-desc">Recetas insignia y cortes generosos</span>
+            </div>
+          </div>
+          <div class="attribute-item">
+            <span class="attribute-index">II</span>
+            <div>
+              <strong class="attribute-title">Preparados al momento</strong>
+              <span class="attribute-desc">Textura fresca sin espera en vitrina</span>
+            </div>
+          </div>
+          <div class="attribute-item">
+            <span class="attribute-index">III</span>
+            <div>
+              <strong class="attribute-title">Delivery en Temuco</strong>
+              <span class="attribute-desc">Pedido directo sin recargos de apps</span>
+            </div>
+          </div>
+        </div>
       </div>
-      <a href="#esencia" class="scroll-cue"><span></span> SCROLL PARA DESCUBRIR</a>
     </section>
 
-    <section class="intro section-light" id="esencia">
-      <div class="intro-topline"><span>01 — NUESTRA ESENCIA</span><span>ORO SUSHI</span></div>
-      <div class="intro-grid">
-        <div class="intro-heading">
-          <p class="eyebrow dark"><span class="eyebrow-line"></span> MÁS QUE SUSHI</p>
-          <h2>La diferencia<br>está en <em>los detalles.</em></h2>
+    <!-- =========================================================
+         PROMO DESTACADA DE LA CASA (FRANJA EDITORIAL HORIZONTAL)
+         ========================================================= -->
+    <section class="featured-spread-section" id="destacados">
+      <div class="container">
+        <div class="featured-spread">
+          <div class="featured-media">
+            <img src="assets/img/carta/tabla-economic.jpg"
+                 alt="Selección signature GORO Sushi 30 piezas"
+                 width="720"
+                 height="478"
+                 loading="lazy"
+                 decoding="async" />
+          </div>
+
+          <div class="featured-copy">
+            <span class="editorial-tag">PROMO DESTACADA &middot; PREMIUM SIGNATURE &middot; 30 PIEZAS</span>
+            <h2 class="featured-title">Goro Sushi + Pacífico Acevichado + Tokio Crunch</h2>
+            <p class="featured-desc">
+              Nuestra selección insignia en 30 cortes: camarón apanado en salmón con maracuyá y merkén, atún acevichado con mini ceviche, y pollo crunch con queso crema gratinado y papas hilo.
+            </p>
+          </div>
+
+          <div class="featured-price-col">
+            <span class="featured-price-label">TABLA 30 PIEZAS</span>
+            <span class="featured-price">$19.900</span>
+            <span class="featured-price-note">3 rolls de autor</span>
+          </div>
         </div>
-        <div class="intro-text">
-          <p class="lead">Creemos que una buena experiencia se construye desde lo simple: buenos ingredientes, cuidado en cada preparación y el tiempo necesario para disfrutar.</p>
-          <p>Oro Sushi nace para convertir un momento cotidiano en algo memorable. Una mesa, buena compañía y sabores que invitan a volver.</p>
-          <a class="underlined-link" href="#carta">Conoce nuestra propuesta <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="intro-image-wrap">
-        <div class="intro-image" role="img" aria-label="Preparación de sushi con ingredientes frescos"></div>
-        <div class="image-index">UNA PAUSA<br>BIEN MERECIDA <span>✳</span></div>
       </div>
     </section>
 
+    <!-- =========================================================
+         CARTA OFICIAL GORO SUSHI (CON NAVEGACIÓN EDITORIAL STICKY)
+         ========================================================= -->
     <section class="menu-section" id="carta">
-      <div class="section-topline"><span>02 — NUESTRA SELECCIÓN</span><span>DESCUBRE A TU MANERA</span></div>
-      <div class="menu-heading-row">
-        <div>
-          <p class="eyebrow"><span class="eyebrow-line"></span> SABORES PARA COMPARTIR</p>
-          <h2>Una carta para<br><em>dejarse llevar.</em></h2>
+      <div class="container">
+        <div class="carta-intro">
+          <div class="carta-intro-left">
+            <span class="editorial-tag">CARTA OFICIAL &middot; TEMUCO</span>
+            <h2 class="section-title">Menú Carta GORO Sushi</h2>
+          </div>
+          <p class="section-subtitle">
+            Recorre cada sección de la carta. Cuando tengas lista tu elección, pulsa <strong>“Pedir aquí”</strong> para coordinar tu despacho al instante por WhatsApp.
+          </p>
         </div>
-        <p class="menu-intro">Cada elección tiene su propio ritmo. Encuentra tu favorito y disfruta el momento.</p>
       </div>
 
-      <div class="menu-grid">
-        <article class="menu-card">
-          <div class="menu-image menu-image-one" role="img" aria-label="Rolls de sushi variados"></div>
-          <div class="menu-card-meta"><span>01 / PARA DESCUBRIR</span><span class="round-arrow">↗</span></div>
-          <h3>Rolls de autor</h3>
-          <p>Combinaciones creativas, texturas y sabores que se encuentran en cada pieza.</p>
-        </article>
-        <article class="menu-card menu-card-offset">
-          <div class="menu-image menu-image-two" role="img" aria-label="Sushi tradicional y nigiri"></div>
-          <div class="menu-card-meta"><span>02 / LA ESENCIA</span><span class="round-arrow">↗</span></div>
-          <h3>Clásicos japoneses</h3>
-          <p>Una mirada a los sabores esenciales, con una presentación cuidada al detalle.</p>
-        </article>
-        <article class="menu-card">
-          <div class="menu-image menu-image-three" role="img" aria-label="Bandeja de sushi para compartir"></div>
-          <div class="menu-card-meta"><span>03 / EN BUENA COMPAÑÍA</span><span class="round-arrow">↗</span></div>
-          <h3>Para compartir</h3>
-          <p>Una selección pensada para reunirse, probar distintos sabores y disfrutar juntos.</p>
-        </article>
+      <!-- MENÚ CARTA STICKY: LÍNEA INFERIOR ACTIVA SIN PESTAÑAS REDONDEADAS -->
+      <nav class="menu-carta-bar" id="menuCartaBar" aria-label="Menú rápido de categorías de la carta">
+        <div class="container menu-carta-scroll">
+          <a href="#promos" class="carta-tab active" data-target="promos">01. Promos</a>
+          <a href="#rolls-autor" class="carta-tab" data-target="rolls-autor">02. Rolls de Autor</a>
+          <a href="#tradicionales" class="carta-tab" data-target="tradicionales">03. Tradicionales (1–29)</a>
+          <a href="#hand-rolls" class="carta-tab" data-target="hand-rolls">04. Hand Rolls</a>
+          <a href="#burgers" class="carta-tab" data-target="burgers">05. Sushi Burgers</a>
+          <a href="#ceviches" class="carta-tab" data-target="ceviches">06. Ceviches</a>
+        </div>
+      </nav>
+
+      <div class="container">
+        <!-- -------------------------------------------------------
+             01. PROMOS & TABLAS (#promos) — COMPOSICIONES EDITORIALES ALTERNADAS
+             ------------------------------------------------------- -->
+        <div class="menu-category" id="promos" data-menu-section>
+          <div class="category-header">
+            <div>
+              <span class="category-number">01 &mdash; PARA COMPARTIR O DARSE UN GUSTO</span>
+              <h3 class="category-title">Promos &amp; Tablas</h3>
+            </div>
+            <p class="category-note">De 30 a 60 piezas &middot; Incluye soya, jengibre y wasabi</p>
+          </div>
+
+          <div class="promos-editorial-flow">
+            <!-- Promo 1 Premium Signature (Foto Izquierda / Texto + Precio Derecha) -->
+            <article class="promo-spread promo-spread-left">
+              <div class="promo-photo">
+                <img src="assets/img/carta/hero-signature.jpg" alt="Promo 1 Premium Signature 30 piezas" width="840" height="313" loading="lazy" decoding="async" />
+              </div>
+              <div class="promo-body">
+                <div class="promo-meta-row">
+                  <span class="editorial-tag">PREMIUM SIGNATURE</span>
+                  <span class="piece-count">30 PIEZAS &middot; 3 ROLLS DE AUTOR</span>
+                </div>
+                <div class="promo-content-grid">
+                  <div>
+                    <h4 class="item-name">Promo 1 — Premium Signature</h4>
+                    <ul class="promo-breakdown">
+                      <li><strong>Goro Sushi:</strong> Camarón apanado + queso crema, envuelto en salmón fresco, coronado con salsa de maracuyá y merkén.</li>
+                      <li><strong>Pacífico Acevichado:</strong> Atún y queso crema con cebollín, envuelto en palta, bañado en salsa acevichada y coronado con mini ceviche de salmón y camarón.</li>
+                      <li><strong>Tokio Crunch:</strong> Pollo apanado, palta y champiñón, envuelto en queso crema gratinado, con salsa agridulce y papas hilo.</li>
+                    </ul>
+                  </div>
+                  <div class="price-column">
+                    <span class="price-caption">VALOR</span>
+                    <span class="editorial-price">$19.900</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Promo 2 Crunch Lovers (Texto + Precio Izquierda / Foto Panorámica Derecha) -->
+            <article class="promo-spread promo-spread-right">
+              <div class="promo-body">
+                <div class="promo-meta-row">
+                  <span class="editorial-tag">CRUNCH LOVERS</span>
+                  <span class="piece-count">30 PIEZAS &middot; 3 ROLLS PANKO</span>
+                </div>
+                <div class="promo-content-grid">
+                  <div>
+                    <h4 class="item-name">Promo 2 — Crunch Lovers</h4>
+                    <ul class="promo-breakdown">
+                      <li><strong>Sunset Salmon:</strong> Salmón, pimiento rojo y queso crema, envuelto en panko crujiente con salsa de maracuyá.</li>
+                      <li><strong>Umami Mix:</strong> Atún, champiñón y palmito, envuelto en panko, aderezado con mix de salsa acevichada y agridulce.</li>
+                      <li><strong>Honey Shrimp:</strong> Camarón cocido, queso crema y cebollín, envuelto en panko con salsa mostaza miel.</li>
+                    </ul>
+                  </div>
+                  <div class="price-column">
+                    <span class="price-caption">VALOR</span>
+                    <span class="editorial-price">$18.900</span>
+                  </div>
+                </div>
+              </div>
+              <div class="promo-photo">
+                <img src="assets/img/carta/crunch-panko.jpg" alt="Promo 2 Crunch Lovers 30 piezas" width="1080" height="264" loading="lazy" decoding="async" />
+              </div>
+            </article>
+
+            <!-- Promo 3 Low Carb Sin Arroz (Banda Fotográfica Panorámica + Desglose Editorial Abierto) -->
+            <article class="promo-panoramic">
+              <div class="promo-panoramic-photo">
+                <img src="assets/img/carta/low-carb.jpg" alt="Promo 3 Low Carb Sin Arroz 40 piezas" width="852" height="214" loading="lazy" decoding="async" />
+              </div>
+              <div class="promo-panoramic-grid">
+                <div class="promo-panoramic-head">
+                  <span class="editorial-tag">LOW CARB &middot; SIN ARROZ</span>
+                  <h4 class="item-name">Promo 3 — Low Carb (Sin Arroz)</h4>
+                  <span class="piece-count">40 PIEZAS &middot; 4 ROLLS SIN ARROZ</span>
+                </div>
+                <ul class="promo-breakdown promo-breakdown-2col">
+                  <li><strong>Dragon Maracuya:</strong> Pollo apanado, palta, queso crema, cebollín y champiñón, envuelto en salmón gratinado con salsa maracuyá y papas hilo.</li>
+                  <li><strong>Green Ocean:</strong> Salmón, camarón cocido, queso crema, palmito y pimiento rojo, envuelto en palta (60 g) con salsa maracuyá.</li>
+                  <li><strong>Serrano Tropical:</strong> Atún, queso crema, palta, pimiento rojo y mango, envuelto en jamón serrano con salsa acevichada.</li>
+                  <li><strong>Veggie Sweet Crunch:</strong> Queso crema, palta, palmito, champiñón, pimiento rojo y mango, envuelto en panko con salsa agridulce y ciboulette.</li>
+                </ul>
+                <div class="price-column">
+                  <span class="price-caption">40 CORTES</span>
+                  <span class="editorial-price">$27.890</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- GORO Economic 60 (Foto Vertical/Formato Amplio Izquierda + Listado 6 Rolls Derecha) -->
+            <article class="promo-spread promo-spread-left">
+              <div class="promo-photo promo-photo-tall">
+                <img src="assets/img/carta/tabla-economic.jpg" alt="GORO Economic 60 piezas" width="720" height="478" loading="lazy" decoding="async" />
+              </div>
+              <div class="promo-body">
+                <div class="promo-meta-row">
+                  <span class="editorial-tag">MÁS CONVENIENTE</span>
+                  <span class="piece-count">60 PIEZAS &middot; 6 ROLLS</span>
+                </div>
+                <div class="promo-content-grid">
+                  <div>
+                    <h4 class="item-name">GORO Economic 60</h4>
+                    <ul class="promo-breakdown promo-breakdown-2col">
+                      <li><strong>Roll Queso:</strong> Camarón, queso crema y cebollín.</li>
+                      <li><strong>Roll Sésamo:</strong> Pollo, queso crema y pimentón.</li>
+                      <li><strong>Roll Frito:</strong> Kanikama, queso crema y champiñón.</li>
+                      <li><strong>Roll Frito:</strong> Pollo, queso crema y cebollín.</li>
+                      <li><strong>Roll Frito:</strong> Pollo, queso crema y palta.</li>
+                      <li><strong>Roll Nori:</strong> Kanikama, queso crema y palta.</li>
+                    </ul>
+                  </div>
+                  <div class="price-column">
+                    <span class="price-caption">60 CORTES</span>
+                    <span class="editorial-price">$21.000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Par Asimétrico de Promos Clásicas (Separadas solo por Divisor Vertical) -->
+            <div class="promo-asymmetric-pair">
+              <article class="promo-column">
+                <div class="promo-strip-photo">
+                  <img src="assets/img/carta/rolls-palta.jpg" alt="Promo 1 40 Piezas de Sushi" width="960" height="338" loading="lazy" decoding="async" />
+                </div>
+                <div class="promo-meta-row">
+                  <span class="editorial-tag-muted">CLÁSICA 40</span>
+                  <span class="piece-count">40 PIEZAS &middot; 4 ROLLS</span>
+                </div>
+                <div class="promo-content-grid">
+                  <div>
+                    <h4 class="item-name">Promo 1 — 40 Piezas de Sushi</h4>
+                    <ul class="promo-breakdown">
+                      <li><strong>Roll Panko:</strong> Queso crema - Kanikama - Palmito.</li>
+                      <li><strong>Roll Panko:</strong> Queso crema - Salmón - Palta.</li>
+                      <li><strong>Roll Palta:</strong> Queso crema - Pollo apanado - Cebollín.</li>
+                      <li><strong>Roll Queso Crema:</strong> Mango - Palta - Atún.</li>
+                    </ul>
+                  </div>
+                  <div class="price-column">
+                    <span class="price-caption">VALOR</span>
+                    <span class="editorial-price">$18.500</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="promo-column">
+                <div class="promo-strip-photo">
+                  <img src="assets/img/carta/rolls-fritos.jpg" alt="Promo 2 30 Piezas de Sushi Fritos" width="804" height="338" loading="lazy" decoding="async" />
+                </div>
+                <div class="promo-meta-row">
+                  <span class="editorial-tag-muted">FULL FRITOS</span>
+                  <span class="piece-count">30 PIEZAS &middot; 3 ROLLS</span>
+                </div>
+                <div class="promo-content-grid">
+                  <div>
+                    <h4 class="item-name">Promo 2 — 30 Piezas de Sushi</h4>
+                    <ul class="promo-breakdown">
+                      <li><strong>Roll Frito:</strong> Queso crema - Salmón - Palta.</li>
+                      <li><strong>Roll Frito:</strong> Queso crema - Camarón apanado - Palmito.</li>
+                      <li><strong>Roll Frito:</strong> Queso crema - Pollo apanado - Cebollín.</li>
+                    </ul>
+                  </div>
+                  <div class="price-column">
+                    <span class="price-caption">VALOR</span>
+                    <span class="editorial-price">$15.900</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Promo 3 Familiar 60 Piezas (Texto + Desglose Izquierda / Fotografía Derecha) -->
+            <article class="promo-spread promo-spread-right promo-spread-last">
+              <div class="promo-body">
+                <div class="promo-meta-row">
+                  <span class="editorial-tag-muted">FAMILIAR 60</span>
+                  <span class="piece-count">60 PIEZAS &middot; 6 ROLLS VARIADOS</span>
+                </div>
+                <div class="promo-content-grid">
+                  <div>
+                    <h4 class="item-name">Promo 3 — 60 Piezas de Sushi</h4>
+                    <ul class="promo-breakdown promo-breakdown-2col">
+                      <li><strong>Roll Palta:</strong> Queso crema - Salmón - Palta.</li>
+                      <li><strong>Roll Sésamo:</strong> Queso crema - Camarón apanado - Palmito.</li>
+                      <li><strong>Roll Queso Crema:</strong> Kanikama - Champiñón - Palmito.</li>
+                      <li><strong>Roll Frito:</strong> Queso crema - Pollo apanado - Cebollín.</li>
+                      <li><strong>Roll Salmón:</strong> Queso crema - Camarón cocido - Mango.</li>
+                      <li><strong>Roll Nori:</strong> Queso crema - Kanikama - Palmito.</li>
+                    </ul>
+                  </div>
+                  <div class="price-column">
+                    <span class="price-caption">60 CORTES</span>
+                    <span class="editorial-price">$26.900</span>
+                  </div>
+                </div>
+              </div>
+              <div class="promo-photo promo-photo-tall">
+                <img src="assets/img/carta/rolls-salmon.jpg" alt="Promo 3 60 Piezas de Sushi" width="444" height="346" loading="lazy" decoding="async" />
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- -------------------------------------------------------
+             02. ROLLS INDIVIDUALES DE AUTOR (#rolls-autor) — LISTADO EDITORIAL ABIERTO
+             ------------------------------------------------------- -->
+        <div class="menu-category" id="rolls-autor" data-menu-section>
+          <div class="autor-editorial-layout">
+            <!-- Columna Editorial Fija con Fotografía Vertical -->
+            <aside class="autor-sidebar">
+              <span class="category-number">02 &mdash; RECETAS INSIGNIA &amp; FUSIÓN</span>
+              <h3 class="category-title">Rolls Individuales</h3>
+              <p class="autor-lead">
+                10 recetas propias preparadas al momento con cortes generosos, salsas de la casa y contrastes de textura.
+              </p>
+              <figure class="autor-feature-photo">
+                <img src="assets/img/carta/rolls-salmon.jpg" alt="Roll envuelto en salmón fresco GORO" width="444" height="346" loading="lazy" decoding="async" />
+                <figcaption>SALMÓN FRESCO &middot; MARACUYÁ &middot; SALSA ACEVICHADA</figcaption>
+              </figure>
+            </aside>
+
+            <!-- Catálogo Lineal con Divisores y Columna Independiente de Precios -->
+            <div class="editorial-dish-list">
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag">INSIGNIA GORO</span>
+                    <span class="dish-sub">SALMÓN &amp; MARACUYÁ</span>
+                  </div>
+                  <h4 class="dish-name">GORO Sushi</h4>
+                  <p class="dish-ingredients">
+                    Camarón apanado + queso crema, envuelto en salmón fresco, coronado con salsa de maracuyá y merkén.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$6.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag">ACEVICHADO</span>
+                    <span class="dish-sub">PALTA &amp; MINI CEVICHE</span>
+                  </div>
+                  <h4 class="dish-name">Pacífico Acevichado</h4>
+                  <p class="dish-ingredients">
+                    Atún y queso crema con cebollín, envuelto en palta, bañado en salsa acevichada y coronado con mini ceviche de salmón y camarón.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$6.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag-muted">GRATINADO</span>
+                    <span class="dish-sub">QUESO CREMA GRATINADO</span>
+                  </div>
+                  <h4 class="dish-name">Tokio Crunch</h4>
+                  <p class="dish-ingredients">
+                    Pollo apanado, palta y champiñón, envuelto en queso crema gratinado, con salsa agridulce y papas hilo.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$6.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag-muted">PANKO</span>
+                    <span class="dish-sub">PANKO DORADO</span>
+                  </div>
+                  <h4 class="dish-name">Sunset Salmon</h4>
+                  <p class="dish-ingredients">
+                    Salmón, pimiento rojo y queso crema, envuelto en panko dorado y bañado en salsa de maracuyá.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$6.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag-muted">PANKO</span>
+                    <span class="dish-sub">DOBLE SALSA</span>
+                  </div>
+                  <h4 class="dish-name">Umami Mix</h4>
+                  <p class="dish-ingredients">
+                    Atún, champiñón y palmito, envuelto en panko, aderezado con un mix de salsa acevichada y agridulce.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$6.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag-muted">PANKO</span>
+                    <span class="dish-sub">MOSTAZA MIEL</span>
+                  </div>
+                  <h4 class="dish-name">Honey Shrimp</h4>
+                  <p class="dish-ingredients">
+                    Camarón cocido, queso crema y cebollín, envuelto en panko crocante con salsa mostaza miel.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$6.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag">ESPECIAL</span>
+                    <span class="dish-sub">SALMÓN GRATINADO</span>
+                  </div>
+                  <h4 class="dish-name">Dragon Maracuya</h4>
+                  <p class="dish-ingredients">
+                    Pollo apanado, palta, queso crema, cebollín y champiñón, envuelto en salmón gratinado con salsa maracuyá y papas hilo.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$7.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag">ESPECIAL</span>
+                    <span class="dish-sub">60 G DE PALTA</span>
+                  </div>
+                  <h4 class="dish-name">Green Ocean</h4>
+                  <p class="dish-ingredients">
+                    Salmón, camarón cocido, queso crema, palmito y pimiento rojo, envuelto en palta (60 g) con salsa maracuyá.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$7.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag">FUSIÓN</span>
+                    <span class="dish-sub">JAMÓN SERRANO</span>
+                  </div>
+                  <h4 class="dish-name">Serrano Tropical</h4>
+                  <p class="dish-ingredients">
+                    Atún, queso crema, palta, pimiento rojo y mango, envuelto en jamón serrano con salsa acevichada.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$7.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag-muted">VEGGIE</span>
+                    <span class="dish-sub">VEGETARIANO CROCANTE</span>
+                  </div>
+                  <h4 class="dish-name">Veggie Sweet Crunch</h4>
+                  <p class="dish-ingredients">
+                    Queso crema, palta, palmito, champiñón, pimiento rojo y mango, envuelto en panko con salsa agridulce y ciboulette.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$7.990</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- -------------------------------------------------------
+             03. ROLLS TRADICIONALES — NUMERADOS DEL 1 AL 29 (#tradicionales)
+             ------------------------------------------------------- -->
+        <div class="menu-category" id="tradicionales" data-menu-section>
+          <div class="category-header">
+            <div>
+              <span class="category-number">03 &mdash; CARTA NUMERADA DEL 1 AL 29</span>
+              <h3 class="category-title">Rolls Tradicionales</h3>
+            </div>
+            <p class="category-note">Pídelos por su número del 1 al 29 según tu envoltura favorita</p>
+          </div>
+
+          <!-- Primer Bloque de Envolturas con Fotografía Editorial Abierta -->
+          <div class="trad-columns trad-columns-photo">
+            <!-- Subgrupo 1: Envueltos en Palta -->
+            <div class="trad-column">
+              <div class="trad-banner">
+                <img src="assets/img/carta/rolls-palta.jpg" alt="Rolls Envueltos en Palta" width="960" height="338" loading="lazy" decoding="async" />
+              </div>
+              <div class="trad-head">
+                <span class="trad-kicker">N° 01 AL 05</span>
+                <h4 class="trad-group-title">Envueltos en Palta</h4>
+              </div>
+              <ul class="trad-list">
+                <li><span class="roll-num">01</span><span class="roll-desc">Queso crema - Salmón - Palta</span><span class="roll-price">$5.990</span></li>
+                <li><span class="roll-num">02</span><span class="roll-desc">Queso crema - Pollo apanado - Cebollín</span><span class="roll-price">$4.990</span></li>
+                <li><span class="roll-num">03</span><span class="roll-desc">Queso crema - Atún - Pimiento rojo</span><span class="roll-price">$6.950</span></li>
+                <li><span class="roll-num">04</span><span class="roll-desc">Queso crema - Camarón cocido - Champiñón</span><span class="roll-price">$5.890</span></li>
+                <li><span class="roll-num">05</span><span class="roll-desc">Palmito - Champiñón - Pimiento rojo</span><span class="roll-price">$4.890</span></li>
+              </ul>
+            </div>
+
+            <!-- Subgrupo 2: Rolls Fritos -->
+            <div class="trad-column">
+              <div class="trad-banner">
+                <img src="assets/img/carta/rolls-fritos.jpg" alt="Rolls Fritos" width="804" height="338" loading="lazy" decoding="async" />
+              </div>
+              <div class="trad-head">
+                <span class="trad-kicker">N° 06 AL 10</span>
+                <h4 class="trad-group-title">Rolls Fritos</h4>
+              </div>
+              <ul class="trad-list">
+                <li><span class="roll-num">06</span><span class="roll-desc">Queso crema - Salmón - Palta</span><span class="roll-price">$5.990</span></li>
+                <li><span class="roll-num">07</span><span class="roll-desc">Queso crema - Pollo apanado - Cebollín</span><span class="roll-price">$4.990</span></li>
+                <li><span class="roll-num">08</span><span class="roll-desc">Queso crema - Atún - Palta</span><span class="roll-price">$6.950</span></li>
+                <li><span class="roll-num">09</span><span class="roll-desc">Queso crema - Camarón apanado - Palmito</span><span class="roll-price">$5.890</span></li>
+                <li><span class="roll-num">10</span><span class="roll-desc">Palmito - Mango - Champiñón</span><span class="roll-price">$4.890</span></li>
+              </ul>
+            </div>
+
+            <!-- Subgrupo 3: Rolls Salmón -->
+            <div class="trad-column">
+              <div class="trad-banner">
+                <img src="assets/img/carta/rolls-salmon.jpg" alt="Rolls Envueltos en Salmón" width="444" height="346" loading="lazy" decoding="async" />
+              </div>
+              <div class="trad-head">
+                <span class="trad-kicker">N° 11 AL 14</span>
+                <h4 class="trad-group-title">Rolls Salmón</h4>
+              </div>
+              <ul class="trad-list">
+                <li><span class="roll-num">11</span><span class="roll-desc">Palta - Kanikama - Champiñón</span><span class="roll-price">$4.890</span></li>
+                <li><span class="roll-num">12</span><span class="roll-desc">Queso crema - Camarón cocido - Mango</span><span class="roll-price">$5.990</span></li>
+                <li><span class="roll-num">13</span><span class="roll-desc">Queso crema - Palta - Champiñón</span><span class="roll-price">$4.890</span></li>
+                <li><span class="roll-num">14</span><span class="roll-desc">Queso crema - Pollo apanado - Cebollín</span><span class="roll-price">$4.990</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Segundo Bloque de Envolturas (Consulta Rápida en 3 Columnas Abiertas) -->
+          <div class="trad-columns trad-columns-compact">
+            <!-- Subgrupo 4: Rolls Queso Crema -->
+            <div class="trad-column">
+              <div class="trad-head">
+                <span class="trad-kicker">N° 15 AL 19</span>
+                <h4 class="trad-group-title">Rolls Queso Crema</h4>
+              </div>
+              <ul class="trad-list">
+                <li><span class="roll-num">15</span><span class="roll-desc">Palmito - Camarón cocido - Palta</span><span class="roll-price">$5.990</span></li>
+                <li><span class="roll-num">16</span><span class="roll-desc">Palta - Pollo apanado - Pimiento rojo</span><span class="roll-price">$5.890</span></li>
+                <li><span class="roll-num">17</span><span class="roll-desc">Mango - Palta - Atún</span><span class="roll-price">$6.950</span></li>
+                <li><span class="roll-num">18</span><span class="roll-desc">Queso crema - Camarón apanado - Cebollín</span><span class="roll-price">$4.980</span></li>
+                <li><span class="roll-num">19</span><span class="roll-desc">Kanikama - Champiñón - Palmito</span><span class="roll-price">$4.990</span></li>
+              </ul>
+            </div>
+
+            <!-- Subgrupo 5: Rolls Sésamo -->
+            <div class="trad-column">
+              <div class="trad-head">
+                <span class="trad-kicker">N° 20 AL 24</span>
+                <h4 class="trad-group-title">Rolls Sésamo</h4>
+              </div>
+              <ul class="trad-list">
+                <li><span class="roll-num">20</span><span class="roll-desc">Queso crema - Salmón - Palta</span><span class="roll-price">$5.990</span></li>
+                <li><span class="roll-num">21</span><span class="roll-desc">Queso crema - Camarón apanado - Palmito</span><span class="roll-price">$5.890</span></li>
+                <li><span class="roll-num">22</span><span class="roll-desc">Queso crema - Kanikama - Palta</span><span class="roll-price">$4.990</span></li>
+                <li><span class="roll-num">23</span><span class="roll-desc">Queso crema - Pollo apanado - Cebollín</span><span class="roll-price">$4.890</span></li>
+                <li><span class="roll-num">24</span><span class="roll-desc">Palmito - Champiñón - Palta</span><span class="roll-price">$4.980</span></li>
+              </ul>
+            </div>
+
+            <!-- Subgrupo 6: Rolls Nori -->
+            <div class="trad-column">
+              <div class="trad-head">
+                <span class="trad-kicker">N° 25 AL 29</span>
+                <h4 class="trad-group-title">Rolls Nori</h4>
+              </div>
+              <ul class="trad-list">
+                <li><span class="roll-num">25</span><span class="roll-desc">Queso crema - Salmón - Champiñón</span><span class="roll-price">$5.890</span></li>
+                <li><span class="roll-num">26</span><span class="roll-desc">Queso crema - Camarón apanado - Palta</span><span class="roll-price">$5.890</span></li>
+                <li><span class="roll-num">27</span><span class="roll-desc">Queso crema - Kanikama - Palmito</span><span class="roll-price">$4.990</span></li>
+                <li><span class="roll-num">28</span><span class="roll-desc">Queso crema - Pollo apanado - Cebollín</span><span class="roll-price">$4.890</span></li>
+                <li><span class="roll-num">29</span><span class="roll-desc">Palmito - Palta - Pimentón rojo</span><span class="roll-price">$4.980</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- -------------------------------------------------------
+             04. HAND ROLLS (#hand-rolls) — COMPOSICIÓN ASIMÉTRICA ABIERTA
+             ------------------------------------------------------- -->
+        <div class="menu-category" id="hand-rolls" data-menu-section>
+          <div class="category-header">
+            <div>
+              <span class="category-number">04 &mdash; ARMA TU HAND ROLL O ELIGE UN CLÁSICO</span>
+              <h3 class="category-title">Hand Rolls</h3>
+            </div>
+            <p class="category-note">Crujientes, contundentes y listos para disfrutar al paso</p>
+          </div>
+
+          <div class="handrolls-asymmetric">
+            <!-- Columna Izquierda: Arma tu Hand Roll -->
+            <div class="handrolls-zone">
+              <span class="zone-label">PERSONALIZABLES &middot; INCLUYEN QUESO CREMA</span>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag">1 PROTEÍNA</span>
+                    <span class="dish-sub">ARMA TU HAND ROLL</span>
+                  </div>
+                  <h4 class="dish-name">1 Proteína + 1 Vegetal + Queso Crema</h4>
+                  <p class="dish-ingredients">
+                    <strong>Proteína a elección:</strong> Pollo apanado, camarón cocido o apanado, salmón o kanikama.<br />
+                    <strong>Vegetal a elección:</strong> Cebollín, palta, pimentón o palmito.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$6.990</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag">DOBLE PROTEÍNA</span>
+                    <span class="dish-sub">ARMA TU HAND ROLL</span>
+                  </div>
+                  <h4 class="dish-name">2 Proteínas + 1 Vegetal + Queso Crema</h4>
+                  <p class="dish-ingredients">
+                    <strong>Proteínas a elección:</strong> Pollo apanado, camarón, salmón, atún o kanikama.<br />
+                    <strong>Vegetal a elección:</strong> Cebollín, palta, pimentón o palmito.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$7.990</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Columna Derecha: Clásicos Panko -->
+            <div class="handrolls-zone">
+              <span class="zone-label">RECETAS CLÁSICAS EN PANKO</span>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag-muted">CLÁSICO</span>
+                    <span class="dish-sub">FAVORITO COTIDIANO</span>
+                  </div>
+                  <h4 class="dish-name">Hand Roll Clásico Pollo</h4>
+                  <p class="dish-ingredients">
+                    Clásico hand roll panko relleno de pollo crocante, queso crema y cebollín fresco.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$4.000</span>
+                </div>
+              </article>
+
+              <article class="dish-row">
+                <div class="dish-main">
+                  <div class="dish-meta">
+                    <span class="editorial-tag-muted">CLÁSICO</span>
+                    <span class="dish-sub">SALMÓN O CAMARÓN</span>
+                  </div>
+                  <h4 class="dish-name">Hand Roll Salmón o Camarón</h4>
+                  <p class="dish-ingredients">
+                    Hand roll panko crocante con proteína marina a elección (salmón fresco o camarón), queso crema y cebollín.
+                  </p>
+                </div>
+                <div class="dish-price-col">
+                  <span class="editorial-price">$5.500</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- -------------------------------------------------------
+             05. GORO SUSHI BURGERS (#burgers) — FOTOGRAFÍA PROTAGONISTA IZQUIERDA
+             ------------------------------------------------------- -->
+        <div class="menu-category" id="burgers" data-menu-section>
+          <div class="category-header">
+            <div>
+              <span class="category-number">05 &mdash; CRUJIENTES &amp; CONTUNDENTES</span>
+              <h3 class="category-title">GORO Sushi Burgers</h3>
+            </div>
+            <p class="category-note">Disponibles en formato individual (1x) o promo dúo (2x)</p>
+          </div>
+
+          <div class="editorial-feature-split feature-photo-left">
+            <figure class="feature-photo-bleed">
+              <img src="assets/img/carta/sushi-burger.jpg" alt="GORO Sushi Burger cortada a la mitad" width="816" height="561" loading="lazy" decoding="async" />
+              <figcaption>CORTEZA PANKO DORADA &middot; RELLENO FUNDIDO AL MOMENTO</figcaption>
+            </figure>
+
+            <div class="feature-items-stack">
+              <article class="feature-item">
+                <div class="dish-meta">
+                  <span class="editorial-tag">CRISPY &amp; FUNDIDO</span>
+                  <span class="dish-sub">1X O PROMO 2X</span>
+                </div>
+                <h4 class="item-name">Chicken Fire Roll Burger</h4>
+                <p class="item-ingredients">
+                  Pollo crispy, queso fundido, cebollín fresco y palta cremosa en formato sushi burger apanada en panko dorado.
+                </p>
+                <div class="tabular-dual-prices">
+                  <div class="tabular-price-cell">
+                    <span class="price-tag-label">INDIVIDUAL (1X)</span>
+                    <span class="editorial-price">$8.500</span>
+                  </div>
+                  <div class="tabular-price-cell tabular-price-accent">
+                    <span class="price-tag-label">PROMO DÚO (2X)</span>
+                    <span class="editorial-price">$14.990</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="feature-item">
+                <div class="dish-meta">
+                  <span class="editorial-tag">PREMIUM</span>
+                  <span class="dish-sub">1X O PROMO 2X</span>
+                </div>
+                <h4 class="item-name">Ocean Premium Burger</h4>
+                <p class="item-ingredients">
+                  Camarón, salmón fresco, palta y queso crema sellados en corteza panko crujiente.
+                </p>
+                <div class="tabular-dual-prices">
+                  <div class="tabular-price-cell">
+                    <span class="price-tag-label">INDIVIDUAL (1X)</span>
+                    <span class="editorial-price">$9.500</span>
+                  </div>
+                  <div class="tabular-price-cell tabular-price-accent">
+                    <span class="price-tag-label">PROMO DÚO (2X)</span>
+                    <span class="editorial-price">$17.990</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- -------------------------------------------------------
+             06. GORO CEVICHES (#ceviches) — FOTOGRAFÍA PROTAGONISTA DERECHA (ALTERNANCIA)
+             ------------------------------------------------------- -->
+        <div class="menu-category" id="ceviches" data-menu-section>
+          <div class="category-header">
+            <div>
+              <span class="category-number">06 &mdash; FRESCURA AL INSTANTE</span>
+              <h3 class="category-title">GORO Ceviches</h3>
+            </div>
+            <p class="category-note">Porciones de 400 g y 500 g &middot; Precios individuales y 2x</p>
+          </div>
+
+          <div class="editorial-feature-split feature-photo-right">
+            <div class="feature-items-stack">
+              <article class="feature-item">
+                <div class="dish-meta">
+                  <span class="editorial-tag">400 GR</span>
+                  <span class="dish-sub">1X O PROMO 2X</span>
+                </div>
+                <h4 class="item-name">Ceviche GORO Mixto (400 g)</h4>
+                <p class="item-ingredients">
+                  Camarón, salmón, palta, cebolla y pimentón preparados frescos al momento.
+                </p>
+                <div class="tabular-dual-prices">
+                  <div class="tabular-price-cell">
+                    <span class="price-tag-label">INDIVIDUAL (1X)</span>
+                    <span class="editorial-price">$9.000</span>
+                  </div>
+                  <div class="tabular-price-cell tabular-price-accent">
+                    <span class="price-tag-label">PROMO DÚO (2X)</span>
+                    <span class="editorial-price">$15.900</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="feature-item">
+                <div class="dish-meta">
+                  <span class="editorial-tag">500 GR &middot; XL</span>
+                  <span class="dish-sub">1X O PROMO 2X</span>
+                </div>
+                <h4 class="item-name">Ceviche GORO XL (500 g)</h4>
+                <p class="item-ingredients">
+                  La misma mezcla premium en versión más contundente. <em>Ideal para compartir... o no.</em>
+                </p>
+                <div class="tabular-dual-prices">
+                  <div class="tabular-price-cell">
+                    <span class="price-tag-label">INDIVIDUAL (1X)</span>
+                    <span class="editorial-price">$9.990</span>
+                  </div>
+                  <div class="tabular-price-cell tabular-price-accent">
+                    <span class="price-tag-label">PROMO DÚO (2X)</span>
+                    <span class="editorial-price">$18.900</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <figure class="feature-photo-bleed">
+              <img src="assets/img/carta/ceviche-goro.jpg" alt="Ceviche GORO con rosa de palta, salmón y camarón" width="912" height="467" loading="lazy" decoding="async" />
+              <figcaption>SALMÓN, CAMARÓN Y PALTA FRESCA &middot; PREPARADO AL INSTANTE</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
-      <div class="menu-bottom"><span>BUEN SABOR. MEJOR MOMENTO.</span><a href="#experiencia" class="text-link">Sigue explorando <span aria-hidden="true">↓</span></a></div>
     </section>
 
-    <section class="quote-section" id="experiencia">
-      <div class="quote-mark">“</div>
-      <p class="eyebrow dark"><span class="eyebrow-line"></span> 03 — LA EXPERIENCIA ORO</p>
-      <blockquote>Los mejores momentos<br>no necesitan una ocasión.<br><em>Solo un buen lugar.</em></blockquote>
-      <div class="quote-bottom"><span>ORO SUSHI</span><span>HAZ DE HOY UN BUEN MOMENTO <b>✳</b></span></div>
-    </section>
+    <!-- =========================================================
+         ESENCIA GORO: MANIFIESTO EDITORIAL & DIRECTORIO DE CONTACTO
+         ========================================================= -->
+    <section class="info-section" id="esencia">
+      <div class="container">
+        <div class="info-editorial-grid">
+          <div class="info-manifesto">
+            <span class="editorial-tag">IDENTIDAD GORO &middot; TEMUCO</span>
+            <h2 class="info-title">Donde la calidad se hace en familia</h2>
+            <p class="essence-lead">
+              Nacimos en Temuco combinando sabor, calidad y actitud. Creemos en el sushi grande, honesto y hecho con el corazón: una experiencia que une lo gourmet con la cercanía del barrio.
+            </p>
 
-    <section class="closing-section">
-      <div class="closing-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> TU PRÓXIMO FAVORITO</p>
-        <h2>El momento<br>es <em>ahora.</em></h2>
-        <p>Explora nuestra propuesta y encuentra ese sabor que transforma cualquier día.</p>
-        <a class="button button-ivory" href="#carta">Volver a la carta <span aria-hidden="true">↗</span></a>
+            <div class="pillars-editorial">
+              <div class="pillar-item">
+                <span class="pillar-num">01</span>
+                <strong>Calidad Real</strong>
+                <span>Ingredientes frescos, rolls grandes y armado cuidado en cada orden.</span>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">02</span>
+                <strong>Rapidez con Flow</strong>
+                <span>Entregas eficientes en Temuco sin sacrificar textura ni temperatura.</span>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">03</span>
+                <strong>Cercanía Directa</strong>
+                <span>Atención humana y transparente por WhatsApp, sin comisiones ocultas.</span>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">04</span>
+                <strong>Actitud Propia</strong>
+                <span>Combinaciones de autor con maracuyá, merkén, panko y leche de tigre.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-directory">
+            <div class="directory-row">
+              <span class="panel-label">CÓMO PEDIR</span>
+              <p class="panel-value">1. Revisa la carta &rarr; 2. Pulsa “Pedir aquí”</p>
+              <span class="panel-hint">El botón fijo en pantalla abre nuestro WhatsApp oficial <strong>+56 9 2944 2623</strong> para tomar tu pedido al instante.</span>
+            </div>
+
+            <div class="directory-row">
+              <span class="panel-label">COBERTURA DE DESPACHO</span>
+              <p class="panel-value">Delivery Temuco</p>
+              <span class="panel-hint">Consulta tu sector directamente al escribirnos por WhatsApp.</span>
+            </div>
+
+            <div class="directory-row">
+              <span class="panel-label">CANALES OFICIALES</span>
+              <p class="panel-value">WhatsApp: +56 9 2944 2623</p>
+              <span class="panel-hint">
+                Instagram: <a href="https://www.instagram.com/gorosushi/" target="_blank" rel="noopener noreferrer" class="inline-accent-link">@gorosushi</a> — Sigue nuestras novedades y promos del mes.
+              </span>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="closing-art" aria-hidden="true"><div class="closing-ring ring-one"></div><div class="closing-ring ring-two"></div><div class="closing-orb"></div><span>ORO<br><small>SUSHI</small></span></div>
     </section>
   </main>
 
+  <!-- =========================================================
+       FOOTER EDITORIAL SOBRIO
+       ========================================================= -->
   <footer class="site-footer">
-    <a class="footer-brand" href="#inicio"><img src="assets/oro-logo.png" alt="Oro Sushi"></a>
-    <div class="footer-center"><span>EL ARTE DE DISFRUTAR CADA BOCADO.</span><span>© <span id="year">2026</span> ORO SUSHI</span></div>
-    <a class="back-top" href="#inicio">VOLVER ARRIBA ↑</a>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/logo-goro.png" alt="GORO Sushi" width="116" height="54" />
+        <p class="footer-copy">
+          <strong>No es delivery, es GORO.</strong> Rolls grandes, promos, sushi burgers, hand rolls y ceviches en Temuco.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#promos">Promos</a>
+        <a href="#rolls-autor">Rolls de Autor</a>
+        <a href="#tradicionales">Tradicionales</a>
+        <a href="#hand-rolls">Hand Rolls</a>
+        <a href="#burgers">Burgers</a>
+        <a href="#ceviches">Ceviches</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GORO Sushi &middot; Delivery Temuco.</p>
+      <p class="footer-note">WhatsApp +56 9 2944 2623 &middot; @gorosushi</p>
+    </div>
   </footer>
+
+  <!-- =========================================================
+       ÚNICO BOTÓN DE PEDIDO: ESQUINAS RECTAS, PROTAGÓNICO Y FIJO
+       ========================================================= -->
+  <a href="https://wa.me/56929442623?text=Hola%20GORO%20Sushi%2C%20estuve%20revisando%20la%20carta%20en%20la%20web%20y%20quisiera%20hacer%20un%20pedido."
+     target="_blank"
+     rel="noopener noreferrer"
+     class="floating-wa-btn js-wa-link"
+     data-wa-text="Hola GORO Sushi, estuve revisando la carta en la web y quisiera hacer un pedido."
+     aria-label="Pedir aquí por WhatsApp al +56 9 2944 2623">
+    <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+    <span>Pedir aquí</span>
+  </a>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
