@@ -14,6 +14,29 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Datos estructurados para Google (horario, zona de reparto y redes) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "GORO Sushi",
+    "description": "Sushi delivery en Temuco: rolls grandes, promos, sushi burgers, hand rolls y ceviches.",
+    "servesCuisine": "Sushi",
+    "telephone": "+56929442623",
+    "areaServed": { "@type": "City", "name": "Temuco" },
+    "sameAs": ["https://www.instagram.com/gorosushi/"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "17:00",
+        "closes": "00:00"
+      }
+    ]
+  }
+  </script>
+
 </head>
 <body>
 
@@ -44,7 +67,7 @@
         <a href="#rolls-autor" class="nav-link">Rolls</a>
         <a href="#burgers" class="nav-link">Burgers</a>
         <a href="#ceviches" class="nav-link">Ceviches</a>
-        <a href="#esencia" class="nav-link">Esencia GORO</a>
+        <a href="#resenas" class="nav-link">Reseñas</a>
       </nav>
 
       <div class="header-mobile-actions">
@@ -940,63 +963,149 @@
     </section>
 
     <!-- =========================================================
-         ESENCIA GORO: MANIFIESTO EDITORIAL & DIRECTORIO DE CONTACTO
+         RESEÑAS GOOGLE BUSINESS PROFILE · CEREZOS SAKURA & PÉTALOS
+         (Reemplaza a "Esencia GORO"). Rotación automática: 5,6 s.
+         ⚠️ Los textos de abajo son EJEMPLOS: reemplázalos por reseñas
+            reales copiadas de tu Google Business Profile.
          ========================================================= -->
-    <section class="info-section" id="esencia">
-      <div class="container">
-        <div class="info-editorial-grid">
-          <div class="info-manifesto">
-            <span class="editorial-tag">IDENTIDAD GORO &middot; TEMUCO</span>
-            <h2 class="info-title">Donde la calidad se hace en familia</h2>
-            <p class="essence-lead">
-              Nacimos en Temuco combinando sabor, calidad y actitud. Creemos en el sushi grande, honesto y hecho con el corazón: una experiencia que une lo gourmet con la cercanía del barrio.
-            </p>
+    <section class="reviews-section" id="resenas" aria-labelledby="reviewsTitle">
+      <!-- Cerezos sakura laterales (decorativos, imágenes estáticas livianas) -->
+      <div class="sakura sakura-left" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 768px)" srcset="assets/img/sakura-left-sm.webp" />
+          <img src="assets/img/sakura-left.webp" alt="" width="480" height="1080" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+      <div class="sakura sakura-right" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 768px)" srcset="assets/img/sakura-right-sm.webp" />
+          <img src="assets/img/sakura-right.webp" alt="" width="480" height="1080" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+      <!-- Pétalos cayendo: los crea js/main.js (animación CSS, sin canvas) -->
+      <div class="petals" id="petals" aria-hidden="true"></div>
 
-            <div class="pillars-editorial">
-              <div class="pillar-item">
-                <span class="pillar-num">01</span>
-                <strong>Calidad Real</strong>
-                <span>Ingredientes frescos, rolls grandes y armado cuidado en cada orden.</span>
-              </div>
-              <div class="pillar-item">
-                <span class="pillar-num">02</span>
-                <strong>Rapidez con Flow</strong>
-                <span>Entregas eficientes en Temuco sin sacrificar textura ni temperatura.</span>
-              </div>
-              <div class="pillar-item">
-                <span class="pillar-num">03</span>
-                <strong>Cercanía Directa</strong>
-                <span>Atención humana y transparente por WhatsApp, sin comisiones ocultas.</span>
-              </div>
-              <div class="pillar-item">
-                <span class="pillar-num">04</span>
-                <strong>Actitud Propia</strong>
-                <span>Combinaciones de autor con maracuyá, merkén, panko y leche de tigre.</span>
-              </div>
-            </div>
+      <div class="container reviews-inner">
+        <header class="reviews-head">
+          <span class="reviews-seal" aria-hidden="true">声</span>
+          <span class="editorial-tag">RESEÑAS &middot; GOOGLE BUSINESS PROFILE</span>
+          <h2 class="reviews-title" id="reviewsTitle">
+            Lo que dicen quienes<br />
+            <em>ya probaron GORO.</em>
+          </h2>
+          <!-- ⚠️ DATOS DE EJEMPLO: reemplaza "4,9" y "120" (también en aria-label) por la nota y el total reales de tu ficha de Google. -->
+          <a class="reviews-rating" href="https://www.google.com/maps/search/?api=1&amp;query=GORO+Sushi+Temuco" target="_blank" rel="noopener noreferrer" aria-label="Calificación en Google: 4,9 de 5 con 120 reseñas">
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            <span class="rating-score">4,9</span>
+            <span class="rating-stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg></span>
+            <span class="rating-count">120 reseñas en Google</span>
+          </a>
+        </header>
+
+        <div class="reviews-slider" id="reviewsSlider" role="region" aria-roledescription="carrusel" aria-label="Reseñas de clientes en Google">
+          <svg class="reviews-enso" viewBox="0 0 200 200" aria-hidden="true">
+            <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="0.8" />
+            <circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width="0.4" stroke-dasharray="2 5" />
+          </svg>
+
+          <div class="reviews-stage" aria-live="off">
+            <article class="review-slide is-active" data-review-slide>
+              <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg></div>
+              <blockquote class="review-quote">
+                <p>Rolls enormes y llegan perfectos. El Goro Sushi con maracuyá y merkén es una locura, ya es mi pedido fijo.</p>
+              </blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">C</span>
+                <span class="review-author">
+                  <strong>Camila R.</strong>
+                  <span class="review-source"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-slide" data-review-slide aria-hidden="true">
+              <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg></div>
+              <blockquote class="review-quote">
+                <p>Pedimos la tabla de 60 piezas y se acabó en minutos. Buen precio, buena atención y despacho puntual.</p>
+              </blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">M</span>
+                <span class="review-author">
+                  <strong>Matías V.</strong>
+                  <span class="review-source"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-slide" data-review-slide aria-hidden="true">
+              <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg></div>
+              <blockquote class="review-quote">
+                <p>El ceviche GORO y las sushi burgers son frescos, bien servidos y distintos a todo lo de Temuco.</p>
+              </blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">F</span>
+                <span class="review-author">
+                  <strong>Francisca S.</strong>
+                  <span class="review-source"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-slide" data-review-slide aria-hidden="true">
+              <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg></div>
+              <blockquote class="review-quote">
+                <p>Panko crujiente, salsas con personalidad y porciones generosas. El mejor delivery de sushi que he probado.</p>
+              </blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">D</span>
+                <span class="review-author">
+                  <strong>Diego A.</strong>
+                  <span class="review-source"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-slide" data-review-slide aria-hidden="true">
+              <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg></div>
+              <blockquote class="review-quote">
+                <p>El Pacífico Acevichado es mi favorito: llega fresco y ordenado. Además, pido directo y sin recargos de apps.</p>
+              </blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">V</span>
+                <span class="review-author">
+                  <strong>Valentina P.</strong>
+                  <span class="review-source"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-slide" data-review-slide aria-hidden="true">
+              <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2l2.93 6.2 6.77.84-4.98 4.66 1.29 6.7L12 17.2 5.99 20.6l1.29-6.7L2.3 9.24l6.77-.84z"/></svg></div>
+              <blockquote class="review-quote">
+                <p>La promo Crunch Lovers y los hand rolls nos encantaron. Todo llegó impecable. Vamos a repetir sin duda.</p>
+              </blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">S</span>
+                <span class="review-author">
+                  <strong>Sebastián M.</strong>
+                  <span class="review-source"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
           </div>
 
-          <div class="info-directory">
-            <div class="directory-row">
-              <span class="panel-label">CÓMO PEDIR</span>
-              <p class="panel-value">1. Revisa la carta &rarr; 2. Pulsa “Pedir aquí”</p>
-              <span class="panel-hint">El botón <strong>«Pedir aquí»</strong> (ubicado a la izquierda de Inicio en computador, o en la barra inferior en celular) abre nuestro WhatsApp oficial <strong>+56 9 2944 2623</strong> al instante.</span>
+          <div class="reviews-controls">
+            <span class="reviews-counter" aria-hidden="true"><b id="reviewsCurrent">01</b> / 06</span>
+            <div class="reviews-ticks">
+            <button type="button" class="review-tick is-active" data-review-tick="0" aria-label="Ver reseña 1 de 6"><span></span></button>
+            <button type="button" class="review-tick" data-review-tick="1" aria-label="Ver reseña 2 de 6"><span></span></button>
+            <button type="button" class="review-tick" data-review-tick="2" aria-label="Ver reseña 3 de 6"><span></span></button>
+            <button type="button" class="review-tick" data-review-tick="3" aria-label="Ver reseña 4 de 6"><span></span></button>
+            <button type="button" class="review-tick" data-review-tick="4" aria-label="Ver reseña 5 de 6"><span></span></button>
+            <button type="button" class="review-tick" data-review-tick="5" aria-label="Ver reseña 6 de 6"><span></span></button>
             </div>
-
-            <div class="directory-row">
-              <span class="panel-label">COBERTURA DE DESPACHO</span>
-              <p class="panel-value">Delivery Temuco</p>
-              <span class="panel-hint">Consulta tu sector directamente al escribirnos por WhatsApp.</span>
-            </div>
-
-            <div class="directory-row">
-              <span class="panel-label">CANALES OFICIALES</span>
-              <p class="panel-value">WhatsApp: +56 9 2944 2623</p>
-              <span class="panel-hint">
-                Instagram: <a href="https://www.instagram.com/gorosushi/" target="_blank" rel="noopener noreferrer" class="inline-accent-link">@gorosushi</a> — Sigue nuestras novedades y promos del mes.
-              </span>
-            </div>
+            <button type="button" class="reviews-toggle" id="reviewsToggle" aria-pressed="false">Pausar</button>
           </div>
+        </div>
+
+        <div class="reviews-cta">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=GORO+Sushi+Temuco" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ver todas las reseñas en Google</a>
+          <p class="reviews-cta-note">¿Ya pediste? Cuéntanos cómo te fue en Google. Nos ayuda a seguir haciendo sushi grande y honesto.</p>
         </div>
       </div>
     </section>
@@ -1022,11 +1131,36 @@
         <a href="#hand-rolls">Hand Rolls</a>
         <a href="#burgers">Burgers</a>
         <a href="#ceviches">Ceviches</a>
+        <a href="#resenas">Reseñas</a>
+      </div>
+    </div>
+    <!-- Información práctica compacta: horario, reparto y contacto -->
+    <div class="container footer-info-wrap">
+      <div class="footer-info">
+        <div class="footer-info-item">
+          <span class="footer-info-label">HORARIO</span>
+          <p class="footer-info-value">Martes a domingo</p>
+          <span class="footer-info-hint">17:00 a 24:00 hrs</span>
+        </div>
+        <div class="footer-info-item">
+          <span class="footer-info-label">ZONA DE REPARTO</span>
+          <p class="footer-info-value">Todo Temuco</p>
+          <span class="footer-info-hint">Delivery directo, sin apps</span>
+        </div>
+        <div class="footer-info-item">
+          <span class="footer-info-label">CONTACTO</span>
+          <p class="footer-info-value">
+            <a href="https://wa.me/56929442623" target="_blank" rel="noopener noreferrer" class="footer-wa-link">+56 9 2944 2623</a>
+          </p>
+          <span class="footer-info-hint">
+            <a href="https://www.instagram.com/gorosushi/" target="_blank" rel="noopener noreferrer" class="footer-ig-link">Instagram @gorosushi</a>
+          </span>
+        </div>
       </div>
     </div>
     <div class="container footer-bottom">
       <p>&copy; 2026 GORO Sushi &middot; Delivery Temuco.</p>
-      <p class="footer-note">WhatsApp +56 9 2944 2623 &middot; @gorosushi</p>
+      <p class="footer-note">Pedidos directos por WhatsApp</p>
     </div>
   </footer>
 
